@@ -4,18 +4,18 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://lunn-aftercare.local"),
   title: {
-    default: "시술 후 주의사항 | 룬피부과의원",
-    template: "%s | 룬피부과의원",
+    default: "术后注意事项 | 仑皮肤科医院",
+    template: "%s | 仑皮肤科医院",
   },
   description:
-    "룬피부과의원 환자분을 위한 시술 후 주의사항 안내. 시술별 회복·관리 포인트를 한 곳에서 확인하세요.",
+    "仑皮肤科医院患者术后注意事项。各项治疗的恢复及护理要点一处可查。",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ko" className="h-full">
+    <html lang="zh-CN" className="h-full">
       <head>
         <link
           rel="stylesheet"

@@ -122,7 +122,7 @@ export async function generateMetadata({
   const t = getTreatment(slug);
   if (!t) return { title: "주의사항" };
   return {
-    title: `${t.name} 시술 후 주의사항`,
+    title: `${t.name} 术后注意事项`,
   };
 }
 
@@ -165,7 +165,7 @@ export default async function TreatmentDetail({
           className="absolute top-4 left-4 sm:top-6 sm:left-6 inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium transition-colors text-white/70 hover:text-white z-10"
         >
           <span className="text-base">←</span>
-          전체 시술
+          全部项目
         </Link>
 
         {/* 헤더 — 시안 .div (피부과 전문의 + LUNN) */}
@@ -174,7 +174,7 @@ export default async function TreatmentDetail({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`${BASE_PATH}/specialist-mark.png`}
-              alt="피부과 전문의"
+              alt="皮肤科专科医生"
               className="h-[44px] w-[44px] drop-shadow-[0_2px_8px_rgba(215,29,32,0.35)]"
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -192,7 +192,7 @@ export default async function TreatmentDetail({
               className="text-[19px] font-semibold leading-[22.3px] whitespace-nowrap mx-[5px]"
               style={{ letterSpacing: "-0.57px", ...SUBTITLE_GRAD }}
             >
-              시술 후 주의사항
+              术后注意事项
             </p>
             <DashWithDiamond side="right" />
           </div>
@@ -269,9 +269,9 @@ export default async function TreatmentDetail({
             className="mt-4 text-[10px] font-medium leading-[15px]"
             style={{ letterSpacing: "-0.3px", color: NUMBER_COLOR }}
           >
-            본 안내는 룬피부과의원에서 시술받으신 환자분의 회복을 돕기 위한 일반 안내입니다.
+            本指引为帮助在仑皮肤科医院接受治疗的患者恢复而提供的一般性说明。
             <br className="hidden sm:inline" />
-            의료 상담이 필요하신 경우 반드시 내원하여 진료 받으시길 권장드립니다.
+            如需医疗咨询,建议务必前往医院接受诊疗。
           </p>
         </div>
         </div>
