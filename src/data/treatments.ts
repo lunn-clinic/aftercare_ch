@@ -35,7 +35,7 @@ export const treatments: Treatment[] = [
   },
   {
     slug: "skin-booster",
-    name: "皮肤针",
+    name: "Re2O/皮肤针",
     category: "regeneration",
     notes: [
       "术后可能出现暂时性的瘀青或肿胀。",
